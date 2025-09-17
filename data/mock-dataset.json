@@ -1,0 +1,652 @@
+{
+  "snowboards": [
+    {
+      "id": "1",
+      "name": "Burton Learn To Ride",
+      "brand": "Burton",
+      "price": 299,
+      "image": "https://images.unsplash.com/photo-1551524164-6cf2ac5313e4?w=300&h=200&fit=crop",
+      "description": "Perfect for beginners with soft flex and easy turning. Features a flat-to-rocker profile for stability and confidence building.",
+      "purchaseUrl": "https://www.amazon.com/s?k=burton+learn+to+ride+snowboard&ref=sr_pg_1",
+      "specs": {
+        "length": "150cm",
+        "flex": "Soft",
+        "shape": "Directional Twin",
+        "skillLevel": "Beginner",
+        "camber": "Flat-to-Rocker",
+        "width": "Regular",
+        "weight": "2.8kg"
+      },
+      "features": [
+        "Forgiving flex pattern",
+        "Easy edge-to-edge transitions",
+        "Stable platform for learning",
+        "Durable construction"
+      ],
+      "terrain": ["Groomers", "Beginner slopes"],
+      "ridingStyle": ["All-mountain", "Learning"]
+    },
+    {
+      "id": "2",
+      "name": "K2 Standard",
+      "brand": "K2",
+      "price": 349,
+      "image": "https://images.unsplash.com/photo-1551524164-6cf2ac5313e4?w=300&h=200&fit=crop",
+      "description": "Great entry-level board with forgiving flex and easy-to-ride camber profile. Perfect for progressing riders.",
+      "purchaseUrl": "https://www.rei.com/search?q=k2+standard+snowboard",
+      "specs": {
+        "length": "152cm",
+        "flex": "Soft",
+        "shape": "Twin",
+        "skillLevel": "Beginner",
+        "camber": "Rocker",
+        "width": "Regular",
+        "weight": "2.9kg"
+      },
+      "features": [
+        "Easy turn initiation",
+        "Stable at speed",
+        "Forgiving edge hold",
+        "Lightweight construction"
+      ],
+      "terrain": ["Groomers", "Park"],
+      "ridingStyle": ["Freestyle", "All-mountain"]
+    },
+    {
+      "id": "3",
+      "name": "Rossignol Circuit",
+      "brand": "Rossignol",
+      "price": 279,
+      "image": "https://images.unsplash.com/photo-1551524164-6cf2ac5313e4?w=300&h=200&fit=crop",
+      "description": "Affordable beginner board with soft flex and rocker profile for easy turning and confidence building.",
+      "purchaseUrl": "https://www.amazon.com/s?k=rossignol+circuit+snowboard&ref=sr_pg_1",
+      "specs": {
+        "length": "148cm",
+        "flex": "Soft",
+        "shape": "Directional",
+        "skillLevel": "Beginner",
+        "camber": "Rocker",
+        "width": "Regular",
+        "weight": "2.7kg"
+      },
+      "features": [
+        "Budget-friendly",
+        "Easy to control",
+        "Stable platform",
+        "Good edge hold"
+      ],
+      "terrain": ["Groomers"],
+      "ridingStyle": ["All-mountain"]
+    },
+    {
+      "id": "4",
+      "name": "Capita DOA",
+      "brand": "Capita",
+      "price": 549,
+      "image": "https://images.unsplash.com/photo-1551524164-6cf2ac5313e4?w=300&h=200&fit=crop",
+      "description": "Versatile all-mountain board perfect for intermediate riders. Great for park and groomers with excellent pop and stability.",
+      "purchaseUrl": "https://www.evo.com/snowboards/capita/doa-snowboard",
+      "specs": {
+        "length": "155cm",
+        "flex": "Medium",
+        "shape": "True Twin",
+        "skillLevel": "Intermediate",
+        "camber": "Hybrid",
+        "width": "Regular",
+        "weight": "3.1kg"
+      },
+      "features": [
+        "True twin shape",
+        "Excellent pop",
+        "Stable at speed",
+        "Great for tricks"
+      ],
+      "terrain": ["Park", "Groomers", "All-mountain"],
+      "ridingStyle": ["Freestyle", "All-mountain"]
+    },
+    {
+      "id": "5",
+      "name": "Burton Custom",
+      "brand": "Burton",
+      "price": 599,
+      "image": "https://images.unsplash.com/photo-1551524164-6cf2ac5313e4?w=300&h=200&fit=crop",
+      "description": "Iconic all-mountain board with perfect balance of stability and playfulness. A true classic for intermediate to advanced riders.",
+      "purchaseUrl": "https://www.burton.com/us/en/p/custom-snowboard/W22-1000000001.html",
+      "specs": {
+        "length": "157cm",
+        "flex": "Medium",
+        "shape": "Directional Twin",
+        "skillLevel": "Intermediate",
+        "camber": "Camber",
+        "width": "Regular",
+        "weight": "3.2kg"
+      },
+      "features": [
+        "Proven design",
+        "Versatile performance",
+        "Excellent edge hold",
+        "Great for all terrain"
+      ],
+      "terrain": ["All-mountain", "Groomers", "Powder"],
+      "ridingStyle": ["All-mountain", "Freeride"]
+    },
+    {
+      "id": "6",
+      "name": "Lib Tech Box Knife",
+      "brand": "Lib Tech",
+      "price": 529,
+      "image": "https://images.unsplash.com/photo-1551524164-6cf2ac5313e4?w=300&h=200&fit=crop",
+      "description": "Park-focused board with medium flex and true twin shape for freestyle riding. Perfect for rails, jumps, and tricks.",
+      "purchaseUrl": "https://www.lib-tech.com/snowboards/box-knife/",
+      "specs": {
+        "length": "153cm",
+        "flex": "Medium",
+        "shape": "True Twin",
+        "skillLevel": "Intermediate",
+        "camber": "C2",
+        "width": "Regular",
+        "weight": "3.0kg"
+      },
+      "features": [
+        "Magne-traction edges",
+        "True twin shape",
+        "Park optimized",
+        "Durable construction"
+      ],
+      "terrain": ["Park", "Groomers"],
+      "ridingStyle": ["Freestyle"]
+    },
+    {
+      "id": "7",
+      "name": "Jones Mountain Twin",
+      "brand": "Jones",
+      "price": 649,
+      "image": "https://images.unsplash.com/photo-1551524164-6cf2ac5313e4?w=300&h=200&fit=crop",
+      "description": "High-performance all-mountain board for advanced riders. Excellent in powder and on groomers with eco-friendly construction.",
+      "purchaseUrl": "https://www.jonessnowboards.com/snowboards/mountain-twin/",
+      "specs": {
+        "length": "158cm",
+        "flex": "Medium-Stiff",
+        "shape": "Directional Twin",
+        "skillLevel": "Advanced",
+        "camber": "Camber",
+        "width": "Regular",
+        "weight": "3.3kg"
+      },
+      "features": [
+        "Eco-friendly materials",
+        "Excellent powder float",
+        "Stable at high speeds",
+        "Great edge hold"
+      ],
+      "terrain": ["All-mountain", "Powder", "Backcountry"],
+      "ridingStyle": ["Freeride", "All-mountain"]
+    },
+    {
+      "id": "8",
+      "name": "Never Summer Proto Synthesis",
+      "brand": "Never Summer",
+      "price": 699,
+      "image": "https://images.unsplash.com/photo-1551524164-6cf2ac5313e4?w=300&h=200&fit=crop",
+      "description": "Premium all-mountain board with hybrid camber and carbon fiber construction. Built for advanced riders who demand performance.",
+      "purchaseUrl": "https://www.neversummer.com/snowboards/proto-synthesis/",
+      "specs": {
+        "length": "160cm",
+        "flex": "Stiff",
+        "shape": "Directional",
+        "skillLevel": "Advanced",
+        "camber": "Hybrid",
+        "width": "Regular",
+        "weight": "3.4kg"
+      },
+      "features": [
+        "Carbon fiber construction",
+        "Hybrid camber profile",
+        "Premium materials",
+        "High-performance design"
+      ],
+      "terrain": ["All-mountain", "Powder", "Backcountry"],
+      "ridingStyle": ["Freeride", "All-mountain"]
+    },
+    {
+      "id": "9",
+      "name": "Ride Warpig",
+      "brand": "Ride",
+      "price": 579,
+      "image": "https://images.unsplash.com/photo-1551524164-6cf2ac5313e4?w=300&h=200&fit=crop",
+      "description": "Wide, short board perfect for powder and freestyle. Unique shape for advanced riders who want something different.",
+      "purchaseUrl": "https://www.ride-snowboards.com/snowboards/warpig/",
+      "specs": {
+        "length": "154cm",
+        "flex": "Medium-Stiff",
+        "shape": "Directional",
+        "skillLevel": "Advanced",
+        "camber": "Rocker",
+        "width": "Wide",
+        "weight": "3.2kg"
+      },
+      "features": [
+        "Wide platform",
+        "Excellent powder float",
+        "Unique design",
+        "Stable at speed"
+      ],
+      "terrain": ["Powder", "All-mountain"],
+      "ridingStyle": ["Freeride", "Powder"]
+    },
+    {
+      "id": "10",
+      "name": "Burton Flight Attendant",
+      "brand": "Burton",
+      "price": 799,
+      "image": "https://images.unsplash.com/photo-1551524164-6cf2ac5313e4?w=300&h=200&fit=crop",
+      "description": "Premium freeride board with carbon fiber construction. Built for speed and precision on big mountain terrain.",
+      "purchaseUrl": "https://www.burton.com/us/en/p/flight-attendant-snowboard/W22-1000000001.html",
+      "specs": {
+        "length": "162cm",
+        "flex": "Stiff",
+        "shape": "Directional",
+        "skillLevel": "Expert",
+        "camber": "Camber",
+        "width": "Regular",
+        "weight": "3.5kg"
+      },
+      "features": [
+        "Carbon fiber construction",
+        "High-speed stability",
+        "Precision control",
+        "Big mountain design"
+      ],
+      "terrain": ["Big mountain", "Powder", "Backcountry"],
+      "ridingStyle": ["Freeride", "Big mountain"]
+    },
+    {
+      "id": "11",
+      "name": "Jones Flagship",
+      "brand": "Jones",
+      "price": 749,
+      "image": "https://images.unsplash.com/photo-1551524164-6cf2ac5313e4?w=300&h=200&fit=crop",
+      "description": "Ultimate freeride board for expert riders. Designed for big mountain and backcountry with eco-friendly materials.",
+      "purchaseUrl": "https://www.jonessnowboards.com/snowboards/flagship/",
+      "specs": {
+        "length": "164cm",
+        "flex": "Stiff",
+        "shape": "Directional",
+        "skillLevel": "Expert",
+        "camber": "Camber",
+        "width": "Regular",
+        "weight": "3.6kg"
+      },
+      "features": [
+        "Eco-friendly construction",
+        "Big mountain optimized",
+        "Excellent powder performance",
+        "High-speed stability"
+      ],
+      "terrain": ["Big mountain", "Backcountry", "Powder"],
+      "ridingStyle": ["Freeride", "Big mountain"]
+    }
+  ],
+  "userProfiles": [
+    {
+      "id": "user_1",
+      "name": "Sarah Chen",
+      "age": 24,
+      "height": 168,
+      "weight": 63,
+      "skillLevel": "beginner",
+      "ridingStyle": "freestyle",
+      "budget": {
+        "min": 300,
+        "max": 700
+      },
+      "preferences": {
+        "terrain": ["park", "groomers"],
+        "brands": ["Burton", "K2"],
+        "colors": ["black", "white", "blue"]
+      },
+      "conversationHistory": [
+        {
+          "timestamp": "2024-01-15T10:30:00Z",
+          "message": "I'm a 168cm 63kg beginner female rider. Any recommendations?",
+          "response": "Great! For beginners, I recommend softer flex boards that are forgiving and easy to control. What type of riding interests you most - freestyle (tricks, park), freeride (all-mountain), or powder riding?",
+          "recommendations": []
+        }
+      ]
+    },
+    {
+      "id": "user_2",
+      "name": "Mike Rodriguez",
+      "age": 31,
+      "height": 180,
+      "weight": 85,
+      "skillLevel": "intermediate",
+      "ridingStyle": "all-mountain",
+      "budget": {
+        "min": 400,
+        "max": 800
+      },
+      "preferences": {
+        "terrain": ["all-mountain", "powder"],
+        "brands": ["Jones", "Never Summer"],
+        "colors": ["green", "black", "gray"]
+      },
+      "conversationHistory": [
+        {
+          "timestamp": "2024-01-14T14:20:00Z",
+          "message": "I'm an intermediate rider looking for an all-mountain board",
+          "response": "Perfect! All-mountain boards are great for versatility. What's your height and weight? This helps determine the right board length.",
+          "recommendations": []
+        }
+      ]
+    }
+  ],
+  "conversationTemplates": [
+    {
+      "id": "greeting",
+      "message": "Hi! I'm here to help you find the perfect snowboard. Let's start with your skill level - are you a beginner, intermediate, advanced, or expert rider?",
+      "nextStep": "skill_level"
+    },
+    {
+      "id": "skill_level_beginner",
+      "message": "Great! For beginners, I recommend softer flex boards that are forgiving and easy to control. What type of riding interests you most - freestyle (tricks, park), freeride (all-mountain), or powder riding?",
+      "nextStep": "riding_style"
+    },
+    {
+      "id": "skill_level_intermediate",
+      "message": "Perfect! Intermediate riders have more options. Are you more into freestyle (park, tricks), freeride (all-mountain), or do you prefer powder riding?",
+      "nextStep": "riding_style"
+    },
+    {
+      "id": "skill_level_advanced",
+      "message": "Excellent! Advanced riders can handle stiffer boards and more aggressive shapes. What's your preferred riding style - freestyle, freeride, or powder?",
+      "nextStep": "riding_style"
+    },
+    {
+      "id": "riding_style_freestyle",
+      "message": "Freestyle is awesome! For park and tricks, you'll want a twin-tip board. What's your height and weight? This helps determine the right board length.",
+      "nextStep": "physical_attributes"
+    },
+    {
+      "id": "riding_style_freeride",
+      "message": "Freeride is great for versatility! All-mountain boards are perfect for that. What's your height and weight? This helps determine the right board length.",
+      "nextStep": "physical_attributes"
+    },
+    {
+      "id": "budget_question",
+      "message": "What's your budget range? I can recommend boards from $200 to $800+ depending on your preferences.",
+      "nextStep": "recommendations"
+    }
+  ],
+  "recommendationRules": [
+    {
+      "skillLevel": "beginner",
+      "criteria": {
+        "flex": ["Soft"],
+        "shape": ["Directional Twin", "Twin"],
+        "priceRange": [200, 400],
+        "terrain": ["Groomers", "Beginner slopes"]
+      },
+      "priority": 1
+    },
+    {
+      "skillLevel": "intermediate",
+      "criteria": {
+        "flex": ["Medium"],
+        "shape": ["True Twin", "Directional Twin"],
+        "priceRange": [400, 600],
+        "terrain": ["All-mountain", "Park", "Groomers"]
+      },
+      "priority": 2
+    },
+    {
+      "skillLevel": "advanced",
+      "criteria": {
+        "flex": ["Medium-Stiff", "Stiff"],
+        "shape": ["Directional", "Directional Twin"],
+        "priceRange": [600, 800],
+        "terrain": ["All-mountain", "Powder", "Backcountry"]
+      },
+      "priority": 3
+    },
+    {
+      "ridingStyle": "freestyle",
+      "criteria": {
+        "shape": ["True Twin", "Twin"],
+        "terrain": ["Park", "Groomers"],
+        "features": ["twin-tip", "park-optimized"]
+      },
+      "priority": 1
+    },
+    {
+      "ridingStyle": "freeride",
+      "criteria": {
+        "shape": ["Directional", "Directional Twin"],
+        "terrain": ["All-mountain", "Powder", "Backcountry"],
+        "features": ["powder-optimized", "stability"]
+      },
+      "priority": 1
+    }
+  ],
+  "brands": [
+    {
+      "name": "Burton",
+      "country": "USA",
+      "founded": 1977,
+      "specialty": "All-mountain, Freestyle",
+      "priceRange": "Mid to High",
+      "website": "https://www.burton.com"
+    },
+    {
+      "name": "K2",
+      "country": "USA",
+      "founded": 1962,
+      "specialty": "All-mountain, Freestyle",
+      "priceRange": "Mid",
+      "website": "https://www.k2snowboarding.com"
+    },
+    {
+      "name": "Jones",
+      "country": "USA",
+      "founded": 2009,
+      "specialty": "Freeride, Backcountry",
+      "priceRange": "High",
+      "website": "https://www.jonessnowboards.com"
+    },
+    {
+      "name": "Capita",
+      "country": "Austria",
+      "founded": 2000,
+      "specialty": "Freestyle, Park",
+      "priceRange": "Mid to High",
+      "website": "https://www.capitasnowboarding.com"
+    },
+    {
+      "name": "Lib Tech",
+      "country": "USA",
+      "founded": 1988,
+      "specialty": "Freestyle, All-mountain",
+      "priceRange": "Mid to High",
+      "website": "https://www.lib-tech.com"
+    },
+    {
+      "name": "Never Summer",
+      "country": "USA",
+      "founded": 1983,
+      "specialty": "All-mountain, Freeride",
+      "priceRange": "High",
+      "website": "https://www.neversummer.com"
+    },
+    {
+      "name": "Ride",
+      "country": "USA",
+      "founded": 1992,
+      "specialty": "All-mountain, Freestyle",
+      "priceRange": "Mid",
+      "website": "https://www.ride-snowboards.com"
+    },
+    {
+      "name": "Rossignol",
+      "country": "France",
+      "founded": 1907,
+      "specialty": "All-mountain, Beginner",
+      "priceRange": "Low to Mid",
+      "website": "https://www.rossignol.com"
+    }
+  ],
+  "terrainTypes": [
+    {
+      "name": "Groomers",
+      "description": "Smooth, machine-groomed slopes",
+      "difficulty": "Beginner to Advanced",
+      "boardRequirements": "Versatile, good edge hold"
+    },
+    {
+      "name": "Park",
+      "description": "Terrain parks with jumps, rails, and features",
+      "difficulty": "Intermediate to Expert",
+      "boardRequirements": "Twin-tip, flexible, durable"
+    },
+    {
+      "name": "Powder",
+      "description": "Deep, untracked snow",
+      "difficulty": "Intermediate to Expert",
+      "boardRequirements": "Wide, directional, rocker profile"
+    },
+    {
+      "name": "All-mountain",
+      "description": "Mixed terrain including groomers, powder, and trees",
+      "difficulty": "All levels",
+      "boardRequirements": "Versatile, balanced performance"
+    },
+    {
+      "name": "Backcountry",
+      "description": "Ungroomed, remote terrain",
+      "difficulty": "Advanced to Expert",
+      "boardRequirements": "Stable, directional, durable"
+    }
+  ],
+  "sizeGuide": {
+    "heightRanges": [
+      {
+        "minHeight": 140,
+        "maxHeight": 150,
+        "boardLengths": ["140-148cm"],
+        "description": "Smaller riders need shorter boards for better control"
+      },
+      {
+        "minHeight": 150,
+        "maxHeight": 165,
+        "boardLengths": ["148-158cm"],
+        "description": "Medium height riders can use standard board lengths"
+      },
+      {
+        "minHeight": 165,
+        "maxHeight": 180,
+        "boardLengths": ["155-165cm"],
+        "description": "Taller riders need longer boards for stability"
+      },
+      {
+        "minHeight": 180,
+        "maxHeight": 200,
+        "boardLengths": ["160-170cm"],
+        "description": "Very tall riders need longer boards for proper weight distribution"
+      }
+    ],
+    "weightConsiderations": [
+      {
+        "weightRange": "Under 60kg",
+        "recommendation": "Softer flex, shorter length",
+        "reason": "Lighter riders need more flexible boards for proper flex"
+      },
+      {
+        "weightRange": "60-80kg",
+        "recommendation": "Medium flex, standard length",
+        "reason": "Average weight riders can use standard board specifications"
+      },
+      {
+        "weightRange": "80-100kg",
+        "recommendation": "Stiffer flex, longer length",
+        "reason": "Heavier riders need stiffer boards to prevent over-flexing"
+      },
+      {
+        "weightRange": "Over 100kg",
+        "recommendation": "Very stiff flex, longer length",
+        "reason": "Heavy riders need maximum stiffness and length for control"
+      }
+    ]
+  },
+  "conversationFlow": {
+    "steps": [
+      {
+        "step": 1,
+        "name": "greeting",
+        "question": "What's your skill level?",
+        "options": ["beginner", "intermediate", "advanced", "expert"],
+        "nextStep": "riding_style"
+      },
+      {
+        "step": 2,
+        "name": "riding_style",
+        "question": "What type of riding interests you?",
+        "options": ["freestyle", "freeride", "all-mountain", "powder"],
+        "nextStep": "physical_attributes"
+      },
+      {
+        "step": 3,
+        "name": "physical_attributes",
+        "question": "What's your height and weight?",
+        "inputType": "text",
+        "nextStep": "budget"
+      },
+      {
+        "step": 4,
+        "name": "budget",
+        "question": "What's your budget range?",
+        "inputType": "text",
+        "nextStep": "recommendations"
+      },
+      {
+        "step": 5,
+        "name": "recommendations",
+        "question": "Here are your personalized recommendations!",
+        "inputType": "display",
+        "nextStep": "complete"
+      }
+    ]
+  },
+  "analytics": {
+    "totalUsers": 1247,
+    "conversationsCompleted": 892,
+    "recommendationsGiven": 2676,
+    "mostPopularBoards": [
+      {
+        "boardId": "4",
+        "name": "Capita DOA",
+        "recommendationCount": 234
+      },
+      {
+        "boardId": "5",
+        "name": "Burton Custom",
+        "recommendationCount": 198
+      },
+      {
+        "boardId": "1",
+        "name": "Burton Learn To Ride",
+        "recommendationCount": 187
+      }
+    ],
+    "skillLevelDistribution": {
+      "beginner": 45,
+      "intermediate": 35,
+      "advanced": 15,
+      "expert": 5
+    },
+    "ridingStyleDistribution": {
+      "freestyle": 30,
+      "all-mountain": 40,
+      "freeride": 20,
+      "powder": 10
+    }
+  }
+}
