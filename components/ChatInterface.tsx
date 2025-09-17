@@ -4,6 +4,16 @@ import { useState, useRef, useEffect } from 'react'
 import { Message } from '@/types'
 import { Send, Bot, User } from 'lucide-react'
 
+// Helper function to format time consistently
+const formatTime = (date: Date): string => {
+  const hours = date.getHours()
+  const minutes = date.getMinutes()
+  const ampm = hours >= 12 ? 'PM' : 'AM'
+  const displayHours = hours % 12 || 12
+  const displayMinutes = minutes.toString().padStart(2, '0')
+  return `${displayHours}:${displayMinutes} ${ampm}`
+}
+
 interface ChatInterfaceProps {
   messages: Message[]
   onSendMessage: (message: string) => void
@@ -24,9 +34,13 @@ export default function ChatInterface({ messages, onSendMessage, isTyping }: Cha
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
+    console.log('Form submitted with message:', inputMessage) // Debug log
     if (inputMessage.trim()) {
+      console.log('Calling onSendMessage with:', inputMessage.trim()) // Debug log
       onSendMessage(inputMessage.trim())
       setInputMessage('')
+    } else {
+      console.log('Message is empty, not sending') // Debug log
     }
   }
 
@@ -70,10 +84,7 @@ export default function ChatInterface({ messages, onSendMessage, isTyping }: Cha
               >
                 <p className="text-sm">{message.text}</p>
                 <p className="text-xs opacity-70 mt-1">
-                  {message.timestamp.toLocaleTimeString([], { 
-                    hour: '2-digit', 
-                    minute: '2-digit' 
-                  })}
+                  {formatTime(message.timestamp)}
                 </p>
               </div>
             </div>
@@ -105,6 +116,12 @@ export default function ChatInterface({ messages, onSendMessage, isTyping }: Cha
           type="text"
           value={inputMessage}
           onChange={(e) => setInputMessage(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+              e.preventDefault()
+              handleSubmit(e)
+            }
+          }}
           placeholder="Type your message..."
           className="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-snow-blue focus:border-transparent"
           disabled={isTyping}

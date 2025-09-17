@@ -1,5 +1,5 @@
 import { Message, Snowboard } from '@/types'
-import { getRecommendations } from '@/data/snowboards'
+import { getRecommendations } from '@/data/snowboards-from-json'
 
 export interface ChatState {
   skillLevel?: 'beginner' | 'intermediate' | 'advanced' | 'expert'

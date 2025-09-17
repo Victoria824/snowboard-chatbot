@@ -12,7 +12,7 @@ export default function Home() {
       id: '1',
       text: "Hi! I'm here to help you find the perfect snowboard. Let's start with your skill level - are you a beginner, intermediate, advanced, or expert rider?",
       sender: 'bot',
-      timestamp: new Date(),
+      timestamp: new Date('2024-01-15T10:00:00Z'), // Static timestamp with timezone to prevent hydration mismatch
     }
   ])
   const [recommendations, setRecommendations] = useState<Snowboard[]>([])
@@ -20,6 +20,8 @@ export default function Home() {
   const [chatState, setChatState] = useState<ChatState>(initialChatState)
 
   const handleSendMessage = (message: string) => {
+    console.log('handleSendMessage called with:', message) // Debug log
+    
     const newMessage: Message = {
       id: Date.now().toString(),
       text: message,
@@ -33,6 +35,8 @@ export default function Home() {
     // Generate bot response with improved logic
     setTimeout(() => {
       const botResponse = generateBotResponse(message, messages, chatState)
+      console.log('Bot response:', botResponse) // Debug log
+      
       const newBotMessage: Message = {
         id: (Date.now() + 1).toString(),
         text: botResponse.text,
@@ -54,9 +58,9 @@ export default function Home() {
           🏂 Snowboard Recommendation Chatbot
         </h1>
         
-        <div className="grid grid-cols-1 lg:grid-cols-5 gap-4 lg:gap-6 h-[calc(100vh-120px)] lg:h-[calc(100vh-200px)]">
-          {/* Chat Interface - 60% width on desktop (3/5 columns) */}
-          <div className="lg:col-span-3 bg-white rounded-lg shadow-lg p-4 lg:p-6 flex flex-col min-h-0">
+        <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 h-[calc(100vh-120px)] sm:h-[calc(100vh-200px)] min-h-[600px]">
+          {/* Chat Interface - 60% width on desktop */}
+          <div className="w-full sm:w-3/5 bg-white rounded-lg shadow-lg p-4 sm:p-6 flex flex-col min-h-0">
             <ChatInterface 
               messages={messages}
               onSendMessage={handleSendMessage}
@@ -64,8 +68,8 @@ export default function Home() {
             />
           </div>
           
-          {/* Recommendations Panel - 40% width on desktop (2/5 columns) */}
-          <div className="lg:col-span-2 bg-white rounded-lg shadow-lg p-4 lg:p-6 flex flex-col min-h-0">
+          {/* Recommendations Panel - 40% width on desktop */}
+          <div className="w-full sm:w-2/5 bg-white rounded-lg shadow-lg p-4 sm:p-6 flex flex-col min-h-0">
             <ProductRecommendations recommendations={recommendations} />
           </div>
         </div>
