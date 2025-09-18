@@ -123,7 +123,7 @@ export default function ChatInterface({ messages, onSendMessage, isTyping }: Cha
             }
           }}
           placeholder="Type your message..."
-          className="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-snow-blue focus:border-transparent"
+          className="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-snow-blue focus:border-transparent bg-white text-gray-900 placeholder-gray-500"
           disabled={isTyping}
         />
         <button
